@@ -1,6 +1,6 @@
 # MiMo Claude Code Local Proxy
 
-一个本地代理服务，用于在 Claude Code、cc-switch 等编程 IDE 或智能体工具中使用 `mimo-v2.5-pro`，绕过常见的兼容性报错：
+一个本地代理服务，用于在 Claude Code等编程IDE或智能体工具中使用 `mimo-v2.5-pro`，绕过常见的兼容性报错：
 
 - `API Error: 400 Param Incorrect`
 - `There's an issue with the selected model (mimo-V2.5-pro). It may not exist or you may not have access to it. Run --model to pick a different model.`
