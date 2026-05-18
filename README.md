@@ -94,11 +94,6 @@ $env:MIMO_BASE_URL = "https://your-upstream.example.com/anthropic"
 python mimo_proxy.py
 ```
 
-## 安全提示
-
-- 不要把 MiMo token、GitHub token 或任何 API key 提交到仓库。
-- 不要把 `.env`、IDE 本地配置、日志文件提交到仓库。
-- 如果 token 曾经发到聊天、截图、Issue 或公开仓库中，请立即撤销并重新生成。
 
 ## 免责声明
 
