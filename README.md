@@ -9,7 +9,7 @@
 
 ## 原理
 
-代理会把 Claude Code / cc-switch 发出的请求转发到 MiMo 的 Anthropic-compatible API：
+代理会把 Claude Code发出的请求转发到 MiMo 的 Anthropic-compatible API：
 
 ```text
 https://token-plan-cn.xiaomimimo.com/anthropic
